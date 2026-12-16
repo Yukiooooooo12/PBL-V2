@@ -1,0 +1,11 @@
+﻿title: YSMG7
+---
+Sunshine: Ish- Hei! Hentikan!!!
+Serangga dan lalat: Mengganggu Sunshine dan berusaha merusak kelopak Sunshine
+Sunshine: Haduuhhh! Berhentiii!!!
+-> Mengambil semprotan air dan gulungan koran
+ [Teks tutorial muncul]
+ <<load_scene "MG7.1">>
+-> Pura-pura tidak tahu
+    <<load_scene "Main Menu">>
+===

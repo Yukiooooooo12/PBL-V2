@@ -1,0 +1,17 @@
+﻿title: YSMG10
+---
+Biscuit: Ahhh… aku bosennnn!!!
+Pon pon: Sama…
+Biscuit: Ngapain yah?...
+-> Main kartu ini aja yok!
+    Pon pon: Kartu???
+    Bisuit: Mau mau mau!!!
+    [Teks tutorial muncul]
+    <<load_scene "MG10.1">>
+-> Tiduran aja dulu deh…
+    Biscuit: Hmm yaudah, aku natap awan aja…
+    Pon pon: Hei itu ada awan berbentuk seperti tikus!
+    Biscuit: Tikus itu tidak ada di awan tinggi, Pon pon.
+    Pon pon: Ya iya deh… terserahhh…
+    <<load_scene "Main Menu">>
+===

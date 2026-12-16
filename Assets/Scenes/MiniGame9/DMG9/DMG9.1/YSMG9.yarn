@@ -1,0 +1,14 @@
+﻿title: YSMG9
+---
+Mochi: Oh! Haiii!
+Mochi: Aku lagi bikin Selimut buat Biscuit.
+Mochi: Dia tidak terbiasa dengan udara dingin di malam dan cuman dia sendiri yang tidak punya selimut.
+-> Aku mau bantu dong!”
+    Mochi: Oh! Bolehhh!
+    Mochi: Ini tidak terlalu sulit kok!
+    [Teks tutorial muncul]
+    <<load_scene "MG9.1">>
+-> Perhatian banget”
+    Mochi: Yaahh, kalau bukan aku, siapa lagi? hehehehe
+    <<load_scene "Main Menu">>
+===

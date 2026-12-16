@@ -1,0 +1,22 @@
+﻿title: YSMG6
+---
+Biscuit: Chikkooooo!!!
+Chiko: !!!
+Biscuit: Kamu dimana???
+Biscuit: Main yokkk!
+Chiko: Waduh…
+Chiko: Aku udah capek tapi si Biscuit malah mau main lagi…
+Chiko: Aku udah bilang aku nak tidur siang ini..
+-> Biar ku bantu. Hei Biscuit!”
+    Biscuit: Eh? Hallooo!
+    Biscuit: Aku gak nemu si Chiko nih…
+    Biscuit: Main sama aku bentar deh yahhh! 
+    Biscuit: Si Chiko mungkin ngajak yang lain buat main tuh
+    Biscuit: hehehehe
+    [Teks tutorial muncul]
+    <<load_scene "MG6.1">>
+-> Eh… semangat kabur dari dia ya…”
+    Chiko: Hahh… iya…
+    Chiko: Bye bye…
+    <<load_scene "Main Menu">>
+===

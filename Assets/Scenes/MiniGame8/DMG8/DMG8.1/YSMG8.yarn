@@ -1,0 +1,15 @@
+﻿title: YSMG8
+---
+Red: Hahh… bosen nih…
+Red: Kita nyanyi bareng yok!
+Red: Dirimu tidak sibuk kan?
+-> Enggak kok!
+    Red: Azekk!
+    Red: Ikuti nada ku yah!
+    [Teks tutorial muncul]
+    <<load_scene "MG8.1>>
+-> Yaahh… soal itu…
+    Red: Ohhh- oke deh! 
+    Red: Lain waktu sajaa
+    <<load_scene "Main Menu>>
+===

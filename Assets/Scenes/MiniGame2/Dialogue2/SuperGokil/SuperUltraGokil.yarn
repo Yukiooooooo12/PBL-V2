@@ -1,0 +1,18 @@
+﻿title: SuperUltraGokil
+---
+Pon pon: Uhmmm…
+Pon pon: Ughhh lapar bangettt…
+Pon pon: Habis main sama Pips tadi jadi bikin aku laper banget…
+-> Pon pon emang mau makan apa?
+    Pon pon: Oh!
+    Pon pon: Aku sebenarnya mau makan aja tapi…
+    Pon pon: …
+    Pon pon: Aku punya semacam… standar.
+    [Teks tutorial muncul]
+    <<load_scene "MG2.1">>
+-> Hmm mungkin Pips mau bagi makanannya ke kamu.
+    Pon pon: Tapi aku kurang suka sama kacang!
+    Pon pon: Hmmm yasudah deh, aku pergi dulu buat cari makan.
+    Pon pon: Bye byeee!
+    <<load_scene "Main Menu">>
+===

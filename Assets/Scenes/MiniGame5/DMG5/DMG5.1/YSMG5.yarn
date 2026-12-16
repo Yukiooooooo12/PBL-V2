@@ -1,0 +1,14 @@
+﻿title: YSMG5
+---
+Pips: Azeekkkk!!!
+Pips: Kacangnya udah tumbuh!
+Pips: Heiii! Bisa bantu aku ngumpulin semua kacang ini gak???
+-> Oh- okeh
+    Pips: Okeeehh! bakal ku lempar yaa!
+    [Teks tutorial muncul]
+    <<load_scene "MG5.1">>
+-> Eh- Maaf mau nyari yang lain!
+    Pips: Awwwhh… oke deh…
+    Pips: Bye byeee!
+    <<load_scene "Main Menu">>
+===

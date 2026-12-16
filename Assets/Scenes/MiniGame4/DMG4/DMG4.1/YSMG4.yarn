@@ -1,0 +1,17 @@
+﻿title: YSMG4
+---
+Kiky: Hai.
+Kiky: …
+Kiky: Aku lagi belajar membaca…
+Kiky: Dan nulis…
+-> Boleh ikutan tak?
+    Kiky: Mhm…
+    Kiky: boleh.
+    [Teks tutorial muncul]
+    <<load_scene "MG4.1">>
+-> Okeh!
+    Kiky: Mhm… 
+    Kiky: Da dah
+    <<load_scene "Main Menu">>
+
+===

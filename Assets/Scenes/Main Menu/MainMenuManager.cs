@@ -10,6 +10,13 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     public void QuitGame()
     {
+        Debug.Log("Quit diklik");
+    #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+    #else
         Application.Quit();
+    #endif
     }
+
+    
 }

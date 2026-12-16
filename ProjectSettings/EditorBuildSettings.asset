@@ -12,8 +12,71 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu/MAin Menu.unity
     guid: 9e462eaf9da5a92189a2f36a0782a8ae
   - enabled: 1
-    path: Assets/Scenes/GameScene.unity
+    path: Assets/Scenes/Introduction/GameScene.unity
     guid: 78ee730b3a796ef3d89734b6d1aa9943
+  - enabled: 1
+    path: Assets/Scenes/SettingsScene.unity
+    guid: 848e210140b827238951eab90cfe064c
+  - enabled: 1
+    path: Assets/Scenes/MiniGame1/MiniGame1.unity
+    guid: 12023c341958c87d7af0bc6664856b11
+  - enabled: 1
+    path: Assets/Scenes/MiniGame1/MiniGame1.1/MiniGame1.1.unity
+    guid: 56ed31cc44b2a19b4ae30a7458e2af97
+  - enabled: 1
+    path: Assets/Scenes/MiniGame2/MiiniGame2.unity
+    guid: c01c4f584bf648f41bce9113317bd481
+  - enabled: 1
+    path: Assets/Scenes/MiniGame3/MiniGame3.3/MG3.3.unity
+    guid: 9c7e075ea548850758d85c24e8761c45
+  - enabled: 1
+    path: Assets/Scenes/MiniGame2/Minigame2.1/MG2.1.unity
+    guid: 6832422a3e7721f67bf712fad8bca194
+  - enabled: 1
+    path: Assets/Scenes/MiniGame3/Scene3.unity
+    guid: 4994783bd412565028864095ed631cf3
+  - enabled: 1
+    path: Assets/Scenes/MiniGame4/Scene4.unity
+    guid: 17eaf6c860994b85f80e546f25577e61
+  - enabled: 1
+    path: Assets/Scenes/MiniGame4/MIniGame4.1/MG4.1.unity
+    guid: fd254c2a72c09887db27fa6b1967bf5e
+  - enabled: 1
+    path: Assets/Scenes/MiniGame5/Scene5.unity
+    guid: dbeb87d87bf3671499592ef2ec4b4e2d
+  - enabled: 1
+    path: Assets/Scenes/MiniGame5/MiniGame5.1/MG5.1.unity
+    guid: c3b78cb36114fcf3790b2e701e2a543e
+  - enabled: 1
+    path: Assets/Scenes/MiniGame6/Scene6.unity
+    guid: ed2e56f68fb4fb61aba455442cbed3f6
+  - enabled: 1
+    path: Assets/Scenes/MiniGame6/MiniGame6.1/MG6.1.unity
+    guid: a5889b64558814e089f95b9fb86e2cf2
+  - enabled: 1
+    path: Assets/Scenes/MiniGame7/Scene7.unity
+    guid: f9745424be69543f3bb50e8a5b4da7ba
+  - enabled: 1
+    path: Assets/Scenes/MiniGame7/MiniGame7.1/MG7.1.unity
+    guid: d04d065cad3c9b36d8b3ba8b13fc8f1f
+  - enabled: 1
+    path: Assets/Scenes/MiniGame8/Scene8.unity
+    guid: 47011295160266b869fb4c9dc91e9eed
+  - enabled: 1
+    path: Assets/Scenes/MiniGame8/MinGame8.1/MG8.1.unity
+    guid: 21c4ef9cea837ac0a97a0b0abce3bf87
+  - enabled: 1
+    path: Assets/Scenes/MiniGame9/Scene9.unity
+    guid: 672df5007f963ccac981e069af724446
+  - enabled: 1
+    path: Assets/Scenes/MiniGame9/MiniGame9.1/MG9.1.unity
+    guid: 6007b0756ccf28d7f8d6c7e272e53e99
+  - enabled: 1
+    path: Assets/Scenes/MiniGame10/Scene10.unity
+    guid: 6ef7612dbfdc5388995f18c5b35b01a5
+  - enabled: 1
+    path: Assets/Scenes/MiniGame10/MiniGame10.1/MG10.1.unity
+    guid: 1ecc15597db39f4d3864ef82db4af50f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

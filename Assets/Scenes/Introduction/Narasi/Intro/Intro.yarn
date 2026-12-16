@@ -1,0 +1,15 @@
+﻿title: Intro
+---
+Admin: Di suatu hutan terdalam, terdapat padang rumput yang sangat luas.
+Admin: Tempat itu memiliki cerita yang penuh kebahagiaan dan kedamaian.
+Admin: Sudah lama tidak tersentuh oleh manusia dan sekarang telah dihiasi hijau rumput yang sangat luas.
+Admin: Karena sudah lama terbengkalai, tempat itu sudah dipenuhi dengan kehidupan damai.
+Admin: Ada beberapa hewan yang dulunya ada dikota namun sekarang sudah tinggal di padang rumput itu.
+Admin: Inilah kisah kehidupan hewan dan tumbuhan di padang rumput terbengkalai.
+Admin: Selamat datang di Pawper Series!
+
+-> Lanjut ke scene berikutnya
+    <<load_scene "MiniGame1">>
+-> Ngga dulu
+    <<load_scene "Main Menu">>
+===

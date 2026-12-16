@@ -1,0 +1,17 @@
+﻿title: Ultra_Super_China
+---
+Biby: …
+Biby: Oh- eh- hallooo!
+Biby: Aku lagi perbaiki boneka ku!
+Biby: Tadi habis dirusakin sama si Harimau di hutan…
+Biby: Sekarang aku lagi berusaha memperbaikinya!
+-> Mau ku bantu ga?
+    Biby: OH! iya bangettt!!! 
+    Biby: Aku masih kurang pandai menjahit soalnya…
+    Biby: Makasihh hehehehe…
+    Teks tutorial muncul
+    <<load_scene "MG3.3">>
+->Oke deh, semangat ya Biby
+    Biby: Iyaa, hati-hati!
+    <<load_scene "Main Menu">>
+===
