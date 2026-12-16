@@ -24,6 +24,7 @@ public class PlayerController2D : MonoBehaviour
     private BoxCollider2D col;
     private bool isGrounded;
     private bool isSliding;
+    private bool localStarted;
     private float lastJumpTime = -1f;
     private Vector2 originalColliderSize;
     private Vector2 originalColliderOffset;
@@ -43,13 +44,28 @@ public class PlayerController2D : MonoBehaviour
 
     private void Update()
     {
-        if (GameManager2D.Instance != null && GameManager2D.Instance.isGameOver)
+        if (IsGameOver())
             return;
 
+        CheckGrounded();
+
+        // Sebelum mulai: diam menunggu tombol lompat/klik ditekan (seperti Chrome Dino)
+        if (!IsGameStarted())
+        {
+            if (GetJumpPressed())
+            {
+                localStarted = true;
+                if (GameManager2D.Instance != null)
+                    GameManager2D.Instance.StartGame();
+
+                Jump();
+            }
+            return;
+        }
+
+        // Setelah mulai: lari makin cepat & terima kontrol lompat/slide
         if (forwardSpeed < maxSpeed)
             forwardSpeed += speedIncreaseRate * Time.deltaTime;
-
-        CheckGrounded();
 
         if (GetJumpPressed() && isGrounded && Time.time - lastJumpTime >= jumpCooldown)
             Jump();
@@ -60,10 +76,27 @@ public class PlayerController2D : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (GameManager2D.Instance != null && GameManager2D.Instance.isGameOver)
+        if (!IsGameStarted() || IsGameOver())
+        {
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
             return;
+        }
 
         rb.linearVelocity = new Vector2(forwardSpeed, rb.linearVelocity.y);
+    }
+
+    private bool IsGameStarted()
+    {
+        if (GameManager2D.Instance != null)
+            return GameManager2D.Instance.isGameStarted;
+        return localStarted;
+    }
+
+    private bool IsGameOver()
+    {
+        if (GameManager2D.Instance != null)
+            return GameManager2D.Instance.isGameOver;
+        return false;
     }
 
     private void CheckGrounded()
