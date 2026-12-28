@@ -155,10 +155,10 @@ TextureImporter:
       name: Pohon 4_0
       rect:
         serializedVersion: 2
-        x: 144
-        y: 93
-        width: 267
-        height: 297
+        x: 162
+        y: 102
+        width: 253
+        height: 284
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fa6c4327da236cf4fb0eb44d147dce3c
+guid: 8508f47cdb241064ca74900f72ec60f8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3037811142182489124
-    second: pohon 1 (1)_0
+      213: -7637033720081889725
+    second: POHON 3_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -152,13 +152,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pohon 1 (1)_0
+      name: POHON 3_0
       rect:
         serializedVersion: 2
-        x: 112
-        y: 24
-        width: 339
-        height: 304
+        x: 185
+        y: 195
+        width: 304
+        height: 276
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -167,8 +167,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 42cc2888329782a20800000000000000
-      internalID: 3037811142182489124
+      spriteID: 346c6d85b4ec30690800000000000000
+      internalID: -7637033720081889725
       vertices: []
       indices: 
       edges: []
@@ -187,7 +187,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      pohon 1 (1)_0: 3037811142182489124
+      POHON 3_0: -7637033720081889725
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
